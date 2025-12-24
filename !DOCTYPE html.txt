@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <title>ब्रह्म बडुक सेवा संस्थान समिति, खरपुर – माघ मेला प्रयाग</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; background:#f5f5f5; color:#222;}
+    header {background:#8b0000; color:#fff; padding:15px 10px; text-align:center;}
+    header h1 {margin:5px 0; font-size:20px;}
+    header h2 {margin:5px 0; font-size:16px;}
+    nav {background:#b22222; text-align:center;}
+    nav a {display:inline-block; padding:8px 12px; color:#fff; text-decoration:none; font-size:14px;}
+    nav a:hover {background:#7a1515;}
+    section {padding:15px 10px; max-width:1000px; margin:0 auto; background:#fff;}
+    h3 {color:#8b0000; margin-top:0;}
+    .hero {text-align:center; padding:15px 10px;}
+    .hero img {max-width:100%; height:auto; border-radius:4px;}
+    .two-col {display:flex; flex-wrap:wrap; gap:15px;}
+    .two-col > div {flex:1 1 280px;}
+    .card {background:#faf0e6; border:1px solid #e0d0c0; padding:10px; border-radius:4px;}
+    ul {margin:0 0 0 18px; padding:0;}
+    footer {background:#333; color:#eee; text-align:center; padding:10px; font-size:13px;}
+    .highlight {color:#b22222; font-weight:bold;}
+    .contact-box {font-size:15px; line-height:1.6;}
+    .qr {max-width:180px; height:auto; margin-top:8px;}
+    @media (max-width:600px){
+      header h1{font-size:18px;}
+      header h2{font-size:14px;}
+      nav a{font-size:13px;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>पंजी क्र.: 06/12/01/13348/19</div>
+  <h1>ब्रह्म बडुक सेवा संस्थान समिति, खरपुर</h1>
+  <h2>वर्ष 2000 से निरंतर – माघ मेला प्रयाग</h2>
+  <div>श्री मद भागवत महापुराण एवं रुद्राभिषेक सेवा</div>
+</header>
+
+<nav>
+  <a href="#about">हमारे बारे में</a>
+  <a href="#event">माघ मेला कार्यक्रम</a>
+  <a href="#schedule">कार्यक्रम तिथियां</a>
+  <a href="#donation">सेवा / सहयोग</a>
+  <a href="#contact">संपर्क</a>
+</nav>
+
+<section class="hero" id="about">
+  <!-- यहाँ आप बैनर की वही फोटो लगा सकते हैं -->
+  <img src="banner.jpg" alt="माघ मेला प्रयाग पोस्टर" />
+  <p>
+    <span class="highlight">ब्रह्म बडुक सेवा संस्थान समिति, खरपुर</span> द्वारा प्रति वर्ष माघ मेला प्रयाग में श्रीमद भागवत महापुराण कथा, रुद्राभिषेक एवं विविध धार्मिक अनुष्ठान श्रद्धापूर्वक आयोजित किए जाते हैं। [web:8]
+  </p>
+  <p>
+    संस्था का उद्देश्य सनातन परंपरा का संरक्षण, साधु‑सेवा, यज्ञ‑अनुष्ठान तथा धार्मिक‑सांस्कृतिक कार्यक्रमों के माध्यम से समाज में आध्यात्मिक जागरण करना है। [web:14]
+  </p>
+</section>
+
+<section id="event">
+  <h3>इस वर्ष का माघ मेला प्रयाग</h3>
+  <div class="two-col">
+    <div class="card">
+      <h4>मुख्य आकर्षण</h4>
+      <ul>
+        <li>श्री मद भागवत महापुराण कथा</li>
+        <li>शिव रुद्राभिषेक एवं रुद्रहवन</li>
+        <li>अखण्ड कीर्तन एवं मंडल पूजा</li>
+        <li>शाही स्नान (माघ पूर्णिमा)</li>
+        <li>हवन, पूर्णाहुति एवं ब्राह्मण भोज</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>धार्मिक महत्व</h4>
+      <p>
+        प्रयागराज संगम पर माघ मास में स्नान, दान और जप को अत्यंत पुण्यकारी माना गया है और यह कुंभ के समान फलदायी वर्णित है। [web:8]
+      </p>
+      <p>
+        माघ पूर्णिमा के गंगाजल में स्नान व भगवान के नाम‑स्मरण से जन्म‑मृत्यु के बंधन से मुक्ति और पितृ‑तर्पण का विशेष फल प्राप्त होता है। [web:8][web:14]
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="schedule">
+  <h3>कार्यक्रम तिथियां (वर्ष 2026)</h3>
+  <div class="card">
+    <ul>
+      <li>अखण्ड कीर्तन प्रारंभ – पौष पूर्णिमा, शनिवार 03 जनवरी 2026</li>
+      <li>माघ स्नान एवं भूमि पूजन – पौष पूर्णिमा, शनिवार 03 जनवरी 2026</li>
+      <li>स्वागतभोज, पूजन बैठक – माघ 13 मंगलवार 13 जनवरी 2026</li>
+      <li>शाही स्नान (मौनी अमावस्या) – माघ 30 रविवार 18 जनवरी 2026</li>
+      <li>मंडप स्थापना – माघ 03 बुधवार 21 जनवरी 2026</li>
+      <li>ब्रह्मभोज (बसंत पंचमी) – माघ 05 शुक्रवार 23 जनवरी 2026</li>
+      <li>हवन, पूर्णाहुति, ब्राह्मण भोजन – माघ 11 शुक्रवार 29 जनवरी 2026</li>
+      <li>माघ स्नान पूर्ण विराम – माघ पूर्णिमा, रविवार 01 फरवरी 2026</li>
+    </ul>
+    <p style="margin-top:8px; font-size:13px;">
+      *तिथियां स्थानीय पंचांग एवं प्रशासनिक व्यवस्था के अनुसार परिवर्तनशील हो सकती हैं।
+    </p>
+  </div>
+</section>
+
+<section id="donation">
+  <h3>सेवा एवं सहयोग</h3>
+  <div class="two-col">
+    <div class="card">
+      <p>
+        श्रद्धालुजन कथा‑स्थल की व्यवस्था, भोजन‑प्रसाद, भंडारा, साधु‑सेवा तथा विविध सेवाओं में अपनी समर्थानुसार तन‑मन‑धन से योगदान कर सकते हैं। [web:14]
+      </p>
+      <p>
+        संस्था गैर‑लाभकारी स्वरूप में कार्य करती है तथा समस्त दान धर्मार्थ कार्यों एवं धार्मिक आयोजन की व्यवस्था में ही लगाया जाता है।
+      </p>
+    </div>
+    <div class="card">
+      <h4>ऑनलाइन दान (PhonePe)</h4>
+      <p>क्यूआर कोड स्कैन कर के सीधे संस्था के अधिकृत खाते में योगदान भेजा जा सकता है।</p>
+      <img src="qr-phonepe.png" alt="PhonePe QR" class="qr" />
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h3>संपर्क विवरण</h3>
+  <div class="contact-box">
+    <p>
+      निवेदक: <span class="highlight">पुज्य माताजी सियाबाई</span><br />
+      पं. ओमप्रकाश ज्योतिर्षी, हरदुआ, खरसरिया, जिला पन्ना (म.प्र.)
+    </p>
+    <p>
+      हाल निवास: मृत्युंजय महादेव मंदिर के पास, बगौता, छतरपुर (म.प्र.)
+    </p>
+    <p>
+      आयोजक एवं कथा वाचक: <span class="highlight">पं. बाल गोविन्द शास्त्री</span>
+    </p>
+    <p>
+      संपर्क नंबर:<br />
+      9826264086, 9981916769, 8770794673
+    </p>
+    <p>
+      स्थल: माघ मेला (प्रयागराज, उत्तर प्रदेश)
+    </p>
+    <p>
+      ई‑मेल / ऑनलाइन संपर्क के लिए यहाँ फॉर्म जोड़ा जा सकता है:
+    </p>
+    <p>
+      <strong>ई‑मेल:</strong> info@brahmbadukseva.org (उदाहरण – वास्तविक ई‑मेल डालें)<br />
+      <strong>फेसबुक / यूट्यूब लिंक:</strong> संस्था के आधिकारिक पेज जोड़ें
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2000–2026 ब्रह्म बडुक सेवा संस्थान समिति, खरपुर. सर्वाधिकार सुरक्षित.
+</footer>
+
+</body>
+</html> 
